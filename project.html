@@ -1,0 +1,108 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>HTML Projects</title>
+    <style>
+        /* 1. Background Image Setup */
+        body {
+            margin: 0;
+            padding: 0;
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            /* Replace the URL below with your actual image path */
+            background: linear-gradient(rgba(0, 0, 0, 0.6), rgba(0, 0, 0, 0.6)), 
+                        url('https://images.unsplash.com/photo-1498050108023-c5249f4df085?auto=format&fit=crop&w=1920');
+            background-size: cover;
+            background-position: center;
+            background-attachment: fixed;
+            min-height: 100vh;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            justify-content: center;
+        }
+
+        .page-title {
+            color: white;
+            font-size: 2.5rem;
+            margin-bottom: 30px;
+            text-shadow: 2px 2px 4px rgba(0,0,0,0.5);
+        }
+
+        /* 2. Container for the cards */
+        .projects-container {
+            display: flex;
+            flex-wrap: wrap;
+            justify-content: center;
+            gap: 20px;
+            max-width: 1000px;
+            padding: 20px;
+        }
+
+        /* 3. Individual Card Styling */
+        .project-item {
+            background: rgba(255, 255, 255, 0.9);
+            padding: 25px;
+            border-radius: 12px;
+            width: 200px;
+            text-align: center;
+            box-shadow: 0 8px 32px rgba(0,0,0,0.3);
+            transition: transform 0.3s ease, background 0.3s ease;
+        }
+
+        /* Hover effect to make it interactive */
+        .project-item:hover {
+            transform: translateY(-10px);
+            background: #ffffff;
+        }
+
+        .project-item a {
+            text-decoration: none;
+            color: #333;
+            font-weight: bold;
+            font-size: 1.1rem;
+            display: block;
+        }
+
+        /* Responsive tweak for small screens */
+        @media (max-width: 600px) {
+            .project-item {
+                width: 80%;
+            }
+        }
+    </style>
+</head>
+<body>
+
+    <h2 class="page-title">My HTML Projects</h2>
+
+    <div class="projects-container">
+        <div class="project-item">
+            <a href="timetable.html">Time Table</a>
+        </div>
+
+        <div class="project-item">
+            <a href="Mypersonalprofile.html">Profile Page</a>
+        </div>
+
+        <div class="project-item">
+            <a href="Temperature.html">Temperature Conversion</a>
+        </div>
+
+        <div class="project-item">
+            <a href="list.html">Ordered & Unordered Lists</a>
+        </div>
+
+        <div class="project-item">
+            <a href="listlinkimage.html">Lists ,Links , Image</a>
+        </div>
+
+        
+        <div class="project-item">
+            <a href="listtable.html">List and Table</a>
+        </div>
+    </div>
+
+</body>
+</html>

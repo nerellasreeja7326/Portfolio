@@ -1,0 +1,124 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>My CSS Projects</title>
+    <style>
+        /* 1. Background and Centering */
+        body {
+            margin: 0;
+            padding: 0;
+            font-family: 'Segoe UI', Arial, sans-serif;
+            /* Replace this URL with your chosen background image */
+            background: linear-gradient(rgba(0, 0, 0, 0.7), rgba(0, 0, 0, 0.7)), 
+                        url('https://images.unsplash.com/photo-1550439062-609e1531270e?auto=format&fit=crop&w=1500');
+            background-size: cover;
+            background-position: center;
+            background-attachment: fixed;
+            min-height: 100vh;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            justify-content: center;
+        }
+
+        .page-title {
+            color: white;
+            font-size: 3rem;
+            margin-bottom: 40px;
+            text-shadow: 2px 4px 10px rgba(0,0,0,0.5);
+        }
+
+        /* 2. Flexbox Grid for Cards */
+        .projects-container {
+            display: flex;
+            flex-wrap: wrap;
+            justify-content: center;
+            gap: 25px;
+            max-width: 1200px;
+            padding: 20px;
+        }
+
+        /* 3. Separate Card Containers */
+        .project-item {
+            background: rgba(255, 255, 255, 0.15); /* Glassmorphism effect */
+            backdrop-filter: blur(10px);
+            border: 1px solid rgba(255, 255, 255, 0.2);
+            padding: 30px;
+            border-radius: 15px;
+            width: 180px;
+            text-align: center;
+            transition: all 0.3s ease;
+            box-shadow: 0 10px 30px rgba(0, 0, 0, 0.3);
+        }
+
+        /* Hover Interaction */
+        .project-item:hover {
+            transform: translateY(-10px);
+            background: rgba(255, 255, 255, 0.25);
+            box-shadow: 0 15px 40px rgba(0, 0, 0, 0.4);
+        }
+
+        .project-item a {
+            text-decoration: none;
+            color: #ffffff;
+            font-weight: 600;
+            font-size: 1.2rem;
+            display: block;
+        }
+
+        /* Mobile Responsive */
+        @media (max-width: 600px) {
+            .project-item {
+                width: 140px;
+                padding: 20px;
+            }
+            .page-title {
+                font-size: 2rem;
+            }
+        }
+    </style>
+</head>
+<body>
+
+    <h2 class="page-title">My CSS Projects</h2>
+
+    <div class="projects-container">
+        
+        <div class="project-item">
+            <a href="passportform.html">Passport</a>
+        </div>
+
+        <div class="project-item">
+            <a href="restaurantmenu.html">Restaurant Menu</a>
+        </div>
+
+        <div class="project-item">
+            <a href="chartpage.html">Message</a>
+        </div>
+
+        <div class="project-item">
+            <a href="bootstrap.html">Bootstrap</a>
+        </div>
+
+        <div class="project-item">
+            <a href="animations.html">Animations</a>
+        </div>
+
+        <div class="project-item">
+            <a href="mediatags.html">Media Tags</a>
+        </div>
+
+        <div class="project-item">
+            <a href="conversions.html">Conversions</a>
+        </div>
+
+        <div class="project-item">
+            <a href="semantictags.html">Semantic Tags</a>
+        </div>
+
+    </div>
+
+</body>
+</html>

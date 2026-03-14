@@ -1,0 +1,37 @@
+form{
+    margin:auto;
+    width:600px;
+    background-color: aliceblue;
+    padding:25px;
+    border-radius: 25px;
+    box-shadow: 0 10px 25px lightblue;
+    align-items: center;
+}
+h2{
+    text-align: center;
+    color: rosybrown;
+}
+body{
+    font-family: Roboto;
+    background: hsl(221, 33%, 75%);
+}
+input,select,textarea{
+    width:100%;
+    padding: 8px;
+    margin: 5px
+}
+label{
+    font-weight: bold;
+}
+button{
+    padding: 10px;
+    margin: 10px;
+    background: #003366;
+    border-radius: 20px;
+    color:white;
+    width: 150px;
+    font-size: 20px;
+}
+button:hover{
+    background: #127be3;
+}
